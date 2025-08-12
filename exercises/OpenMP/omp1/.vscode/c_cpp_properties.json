@@ -1,0 +1,42 @@
+{
+    "configurations": [
+        {
+            "name": "Win32",
+            "includePath": [
+                "${workspaceFolder}/**"
+            ],
+            "defines": [
+                "_DEBUG",
+                "UNICODE",
+                "_UNICODE"
+            ]
+        }
+    ],
+    "version": 4
+}
+
+// {
+//     "configurations": [
+//         {
+//             "name": "WSL",
+//             "compilerPath": "/usr/bin/gcc",
+//             "compilerArgs": [],
+//             "intelliSenseMode": "linux-gcc-x64",
+//             "includePath": [
+//                 "${workspaceFolder}/**",
+//                 "/usr/include/**"  // Keep this as it contains necessary headers
+//                 // "/usr/local/include/**"  // This can be commented out or removed
+//             ],
+//             "defines": [
+//                 "_DEBUG",
+//                 "UNICODE",
+//                 "_UNICODE"
+//             ],
+//             "cStandard": "c11",
+//             "cppStandard": "c++17"
+//         }
+//     ],
+//     "version": 4
+// }
+
+
